@@ -1,0 +1,82 @@
+<html lang="en">
+<head>
+    <title>Encuesta de Satisfacción</title>
+</head>
+<body>
+    <h1>Formulario de Retroalimentación</h1>
+    <h3>Encuesta de Satisfacción del Cliente</h3>
+    <h4>Tu opinión es importante</h4>
+    <h5>Evalúa nuestro servicio</h5>
+    <h6>Información de contacto</h6>
+
+   
+
+    <form action="/procesar-encuesta" method="post"> <label for="tipo_usuario">Eres:</label>
+        <label for="cliente">Cliente</label>
+        <input type="radio" name="tipo_usuario" value="cliente" required>
+
+<br>
+
+
+        <label for="invitado">Invitado</label>
+        
+        <input type="radio" name="tipo_usuario" value="invitado" required>
+        <br>
+        <label for="socio">Socio</label>
+        <input type="radio" name="tipo_usuario" value="socio" required>
+
+        <br>
+        
+        <label for="motivo_contacto">Motivo del contacto</label>
+        
+        <select name="motivo_contacto" id="motivo_contacto" required>
+        
+        
+            <option value="">Selecciona una opción</option>
+            <br>
+            <option value="sugerencia">Sugerencia</option>
+            <br>
+            <option value="reclamo">Reclamo</option>
+            <br>
+            <option value="felicitacion">Felicitación</option>
+            <br>
+            <option value="consulta">Consulta</option>
+        
+        
+        </select>
+
+        <label for="nombre">Tu nombre (opcional):</label>
+        <input type="text" name="nombre" id="nombre">
+<br>
+        <label for="calificacion_general">Calificación general (1-10):</label>
+        <input type="number" name="calificacion_general" id="calificacion_general" min="1" max="10" required>
+    <br>    
+        <label for="email">Tu correo (opcional):</label>
+        <input type="email" name="email" id="email" placeholder="example@mail.com">
+<br>
+        <label for="comentarios">Comentarios:</label>
+        <input type="text" name="comentarios" id="comentarios" placeholder="Escribe aquí tu opinión...">
+<br>
+        <label for="intereses">Áreas de tu interés:</label>
+        <label for="usabilidad">Usabilidad</label>
+        <input type="checkbox" name="intereses[]" id="usabilidad" value="usabilidad">
+        <br>
+        <label for="contenido">Contenido</label>
+        <input type="checkbox" name="intereses[]" id="contenido" value="contenido">
+        <br>
+        <label for="diseno">Diseño</label>
+        <input type="checkbox" name="intereses[]" id="diseno" value="diseno">
+<br>
+        <label for="contacto">
+            <input type="checkbox" name="contacto" id="contacto" value="autorizado">
+            Autorizo que me contacten para seguimiento
+        </label>
+        <br>
+        <br>
+        <button type="submit" value="enviar" id="btn-enviar">Enviar Comentarios</button>
+        
+
+    </form>
+</body>
+
+</html>
